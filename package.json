@@ -1,5 +1,5 @@
 {
-    "name": "patchright-lite-mcp-server",
+    "name": "@iflow-mcp/patchright-lite-mcp-server",
     "version": "1.0.0",
     "description": "A streamlined MCP server for Patchright browser automation",
     "main": "dist/index.js",
@@ -18,5 +18,8 @@
     "devDependencies": {
         "@types/node": "^20.11.0",
         "typescript": "^5.3.3"
+    },
+    "bin": {
+        "patchright-mcp-lite": "dist/index.js"
     }
 }
